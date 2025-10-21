@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>3D Image Carousel</title>
+</head>
+
+<body>
+    <h1 class="title">THIS IS MY FAMILY</h1>
+
+    <div class="container">
+        <span style="--i:1"><img src="./images/do'dam.jpg" alt="Nature"></span>
+        <span style="--i:2"><img src="./images/oyim.jpg" alt="Mountain"></span>
+        <span style="--i:3"><img src="./images/adajonim.jpg" alt="Forest"></span>
+        <span style="--i:4"><img src="./images/onajonim.jpg" alt="Animal"></span>
+        <span style="--i:5"><img src="./images/shahlo.jpg" alt="Beach"></span>
+        <span style="--i:6"><img src="./images/shohista.jpg" alt="City"></span>
+        <span style="--i:7"><img src="./images/akam.jpg" alt="Architecture"></span>
+        <span style="--i:8"><img src="./images/komila.jpg" alt="Flowers"></span>
+    </div>
+
+    <p class="instructions">Hover over the carousel to pause the animation</p>
+
+    <div class="controls">
+        <button class="btn" id="pauseBtn">Pause</button>
+        <button class="btn" id="resumeBtn">Resume</button>
+        <button class="btn" id="reverseBtn">Reverse</button>
+        <button class="btn" id="audioBtn">🎵 Music</button>
+    </div>
+
+    
+    <audio id="bgMusic" loop autoplay>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        
+    </audio>
+
+   <script src="./js/main.js"></script>
+</body>
+</html>
